@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "siteId": "3q46rfh0zqxv30qt",
+  "name": "personal-ip-site",
+  "kind": "react-vite",
+  "devCommand": "vite",
+  "buildCommand": "vite build",
+  "outputDir": "dist",
+  "entry": "index.html",
+  "createdBy": "accio-site-builder",
+  "createdAt": "2026-11-26T06:58:35.600Z",
+  "siteIdSyncStatus": "synced",
+  "installedAt": "2026-11-26T07:09:03.824Z",
+  "databaseUrl": "",
+  "integrations": {
+    "supabase": {
+      "provider": "polardb_supabase",
+      "projectUrl": "https://site-builder.alibaba.com/supabase/v1/sites/3q46rfh0zqxv30qt",
+      "projectId": "3q46rfh0zqxv30qt",
+      "connectedAt": "2026-11-26T07:26:10.873Z"
+    }
+  },
+  "subdomain": "arielzeng",
+  "publishedUrl": "https://arielzeng.site.accio.ai",
+  "publishedAt": "2026-11-27T00:48:28.172Z",
+  "deployId": "dep_1795740502501_5e7e4ef5"
+}
